@@ -1,4 +1,4 @@
-# Minimalist Diana Yin 🌙
+# Minimalist Diana Yin
 
 A minimal Chrome theme in a quiet, night-violet palette, by Miguel Euraque.
 
