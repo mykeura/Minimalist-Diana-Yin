@@ -4,7 +4,7 @@ A minimal Chrome theme in a quiet, night-violet palette, by Miguel Euraque.
 
 A deep violet frame that stands out against a soft lilac toolbar and new tab page, with light gray text. It plays on the light-and-dark feel its name suggests, a night-toned purple rather than a pastel.
 
-![Minimalist Diana Yin Theme Preview](images/preview.png)
+![Minimalist Diana Yin Theme Preview](images/preview.jpg)
 
 ![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg?style=flat-square)
 
